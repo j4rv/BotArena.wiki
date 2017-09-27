@@ -1,4 +1,4 @@
-# Programming your own robot
+## CSharp and IDE
 
 BotArena bots are programmed in **C#** and compiled into a **dll** file that BotArena will load to instantiate your robot.
 
