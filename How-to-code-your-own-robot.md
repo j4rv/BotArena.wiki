@@ -14,12 +14,16 @@ If you are not familiar with Visual Studio, [this page](https://msdn.microsoft.c
 2.2 Change the *Name* and *Solution name* of your project.  
 
 3.0 Now, let's download and add the BotArena and UnityEngine libraries. [They are located here](https://github.com/J4RV/BotArena/tree/libraries/Libraries).  
-3.1 At the right of Visual Studio there should be a windows called *Solution Explorer*. **Right click in *References* and click *Add Reference...***
+3.1 At the right of Visual Studio there should be a windows called *Solution Explorer*. **Right click in *References* and click *Add Reference...***  
 3.2 If you want to move the libraries to another folder, now it's the time to do it.  
 3.3 Click the browse button and add both libraries. Ensure that their checkboxes are ticked and click OK.  
 
-4.0 Create a new class and make it extend an implementable robot (ITank for example).
-4.1 The next steps will be explained with an example...
+4.0 Create a new class and make it extend an implementable robot (ITank for example).  
+4.1 The next steps about programming your robot will be explained with an example...
+
+5.0 When you are done building your robot AI, click **Build -> Build Solution**. This will compile your project into a *dll* file, its location is shown in the *Output* window.  
+5.1 Move your dll into the **Libraries** folder in BotArena.  
+5.2 Check the *How to configure BotArena* page to add your bot to a Match.
 
 ## Example
 
