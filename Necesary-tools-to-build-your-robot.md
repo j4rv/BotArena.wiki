@@ -24,31 +24,3 @@ If you are not familiar with Visual Studio, [this page](https://msdn.microsoft.c
 5.0 When you are done building your robot AI, click **Build -> Build Solution**. This will compile your project into a *dll* file, its location is shown in the *Output* window.  
 5.1 Move your dll into the **Libraries** folder in BotArena.  
 5.2 Check the *How to configure BotArena* page to add your bot to a Match.
-
-## Example
-
-Here is a very basic robot:
-
-```csharp
-using BotArena;
-using UnityEngine;
-
-public class Searcher : ITank
-{
-	public Searcher() {
-		name = "Searcher";
-	}
-
-	public override void Think() {
-		order.AddCommand(Command.ROTATEGUN, 5);
-	}
-
-	public override void OnRobotDetected(RobotInfo robotInfo) {
-		float power = Vector3.Distance(info.position, robotInfo.position) * 0.2f;
-		order.AddCommand(Command.ROTATEGUN, 0);
-		order.AddCommand(Command.ATTACK, power);
-	}
-}
-
-```
-
