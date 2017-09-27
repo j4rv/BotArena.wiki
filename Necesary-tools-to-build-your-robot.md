@@ -1,6 +1,6 @@
 ## CSharp and IDE
 
-BotArena bots are programmed in **C#** and compiled into a **dll** file that BotArena will load to instantiate your robot. You will need to install .NET 3.5 as well.
+BotArena bots are programmed in **C#** and compiled into a **dll** file that BotArena will load to instantiate your robot. You will need to install [.NET 3.5](https://www.microsoft.com/en-us/download/confirmation.aspx?id=21) as well.
 
 You will need an IDE to build your bot, this tutorial will focus on [Microsoft Visual Studio](https://www.visualstudio.com/), but any other IDE should be able to get the job done.  
 If you are not familiar with Visual Studio, [this page](https://msdn.microsoft.com/en-gb/library/ms173064(v=vs.90).aspx) could be useful for you.
