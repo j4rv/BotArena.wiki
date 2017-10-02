@@ -15,10 +15,10 @@
 
 ## Virtual Functions
 
-* Think(): This function gets called every turn.  
-* OnRobotDetected(RobotInfo robotInfo): This one gets called if your robot detects that it is aiming at another robot.  
-* OnWallHit(Collision wallCollision): This one gets called if your robot hits a wall.  
-* OnDeath(IRobot deadRobot): This one gets called if your robot dies.  
+* **Think()**: This function gets called every turn.  
+* **OnRobotDetected(RobotInfo robotInfo)**: This one gets called if your robot detects that it is aiming at another robot.  
+* **OnWallHit(Collision wallCollision)**: This one gets called if your robot hits a wall.  
+* **OnDeath(IRobot deadRobot)**: This one gets called if your robot dies.  
 
 ## Example
 
