@@ -1,13 +1,13 @@
-# A robot class
+## The robot class
 
-## Properties
+### Properties
 
 * **info**: It's a **[RobotInfo](https://github.com/J4RV/BotArena/wiki/RobotInfo)** instance.  
 * **name**: The robot's name, it's currently used in some logs.  
 * **order**: The last **[Order](https://github.com/J4RV/BotArena/wiki/Order)** instance from this robot. You will use this property to add **Commands** that will be executed next turn.
 * **enemies**: A set of **[RobotInfo](https://github.com/J4RV/BotArena/wiki/RobotInfo)** instances. It contains all other robots's info.
 
-## Virtual Methods
+### Virtual Methods
 
 * **Think()**: This function gets called every turn.  
 * **OnRobotDetected(RobotInfo robotInfo)**: This one gets called if your robot detects that it is aiming at another robot.  
