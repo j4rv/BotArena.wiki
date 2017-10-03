@@ -5,7 +5,7 @@
 * **info**: It's a **[RobotInfo](https://github.com/J4RV/BotArena/wiki/RobotInfo)** instance.  
 * **name**: The robot's name, it's currently used in some logs.  
 * **order**: The last **Order** instance from this robot. You will use this property to add **Commands** that will be executed next turn.
-* **enemies**: A set of **RobotInfo** instances. It contains all other robots's info.
+* **enemies**: A set of **[RobotInfo](https://github.com/J4RV/BotArena/wiki/RobotInfo)** instances. It contains all other robots's info.
 
 ## Virtual Functions
 
