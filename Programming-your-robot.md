@@ -49,4 +49,4 @@ The **Think** function will be executed every turn, so this tank will rotate his
 
 The **OnRobotDetected** function will be executed if the robot detects that his gun is pointing to an enemy.  
 * This tank will attack the detected robot with a power that varies depending on said robot's distance.  
-* Adding the rotategun command with zero degrees will override the action added in the Think function, so this tank will not rotate next turn.
+* Adding the rotategun command with zero degrees will override the action added in the Think function, so this tank will not rotate next turn. This could be replaced with the RemoveCommand method.
