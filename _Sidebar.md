@@ -14,3 +14,7 @@
 
 * [RobotInfo](https://github.com/J4RV/BotArena/wiki/RobotInfo)  
 * [Order](https://github.com/J4RV/BotArena/wiki/Order)
+
+***
+
+### **[Credits](https://github.com/J4RV/BotArena/wiki/Credits)**
