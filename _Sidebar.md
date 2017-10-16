@@ -17,4 +17,4 @@
 
 ***
 
-### **[Credits](https://github.com/J4RV/BotArena/wiki/Credits)**
+* ### [Credits](https://github.com/J4RV/BotArena/wiki/Credits)
