@@ -1,5 +1,6 @@
 This class contains information about a robot's state at an specific turn:
 
+* string player;
 * float health;
 * float energy;
 * float agility;
