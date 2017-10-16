@@ -1,3 +1,7 @@
+## Main reference
+
+* [Robocode](http://robocode.sourceforge.net/)
+
 ## Useful video tutorials used
 
 * [Unity: Loading Plugins At Runtime](https://www.youtube.com/watch?v=32blqVYm7pw)  
